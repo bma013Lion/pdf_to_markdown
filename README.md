@@ -40,3 +40,4 @@ pdf_to_markdown/
 - PyPDF2 >= 3.0.0
 # pdf_to_markdown
 # pdf_to_markdown
+# pdf_to_markdown
